@@ -90,3 +90,22 @@
     &nbsp;&nbsp; timeoutSecs (optional) = timeout in seconds to wait until object becomes invisible. Default is 20 seconds.<br/>
     *Example:*<br/>
       &nbsp;&nbsp; waitForObjectToBecomeInvisible(newTicketPage.loadSpinner, 15);
+
+- **waitForObjectToBecomeVisible(obj, [timeoutSecs] )**  <br/>
+    *Description:* <br/>
+    &nbsp;&nbsp; Waits until object becomes Visible/Displayed. It is particularly useful when application shows some object when page is fully loaded, e.g. "Proceed" button is hidden first, but when page is fully loaded it becomes visible. If timeout expires then this function will throw timeout exception.<br/>
+    *Parameters:* <br/>
+    &nbsp;&nbsp; obj = Object to wait on, until it becomes Displayed/Visible.<br/>
+    &nbsp;&nbsp; timeoutSecs (optional) = timeout in seconds to wait until object becomes visible. Default is 20 seconds.<br/>
+    *Example:*<br/>
+      &nbsp;&nbsp; waitForObjectToBecomeVisible(newTicketPage.proceedButton, 15);
+
+- **waitForObjectText(obj, text, timeoutSecs )**  <br/>
+    *Description:* <br/>
+    &nbsp;&nbsp; Waits until object text becomes equal to certain value. If timeout expires then this function will throw timeout exception.<br/>
+    *Parameters:* <br/>
+    &nbsp;&nbsp; obj = Object which text we wait on.<br/>
+    &nbsp;&nbsp; obj = Text to wait on.<br/>
+    &nbsp;&nbsp; timeoutSecs (optional) = timeout in seconds to wait until object becomes visible. Default is 20 seconds.<br/>
+    *Example:*<br/>
+      &nbsp;&nbsp; waitForObjectText(newTicketPage.statusLine, "Completed" );
