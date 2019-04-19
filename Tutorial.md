@@ -71,3 +71,13 @@
     &nbsp;&nbsp; attrValue = Value of css property.<br/>
     *Example:*<br/>
       &nbsp;&nbsp; assertObjectCss(newTicketPage.errorInSubject, "color", "rgb(169, 68, 66)" ); <br/>
+
+## Waiting for full page load (Ajax, JQuery, Angular, SPA)
+
+- **waitForAngularJQueryJS([timeoutSecs])**  <br/>
+    *Description:* <br/>
+    &nbsp;&nbsp; Waits until JS/jQuery/Angular gets idle before proceeding, this makes sure that page is fully loaded from API. If timeout expires this function will throw timeout exception.<br/>
+    *Parameters:* <br/>
+    &nbsp;&nbsp; timeoutSecs (optional) = timeout in seconds to wait until JS/jQuery/Angular calls get idle. Default is 20 seconds.<br/>
+    *Example:*<br/>
+      &nbsp;&nbsp; waitForAngularJQueryJS();
