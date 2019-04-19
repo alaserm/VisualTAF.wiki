@@ -61,3 +61,13 @@
     *Example:*<br/>
       &nbsp;&nbsp; assertObjectAttribute(newTicketPage.subject, "class", "form-element" ); <br/>
       &nbsp;&nbsp; assertObjectAttribute(newTicketPage.description, "cols", params.get("descriptionCols") );
+
+- **assertObjectCss(obj, cssName, cssValue)**  <br/>
+    *Description:* <br/>
+    &nbsp;&nbsp; Checks if the object css property equals to certain value. If not then it throws exception that will be shown in report.<br/>
+    *Parameters:* <br/>
+    &nbsp;&nbsp; obj = page element to be checked<br/>
+    &nbsp;&nbsp; cssName = Name of css property that you want to check.<br/>
+    &nbsp;&nbsp; attrValue = Value of css property.<br/>
+    *Example:*<br/>
+      &nbsp;&nbsp; assertObjectCss(newTicketPage.errorInSubject, "color", "rgb(169, 68, 66)" ); <br/>
