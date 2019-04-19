@@ -133,3 +133,6 @@ getAlertText()
 acceptAlert()
 dismissAlert()
 ```
+
+*For technical support and questions contact **alaserm@yahoo.com**<br>
+I can also provide affordable turn-key automation services for your organisation.*
