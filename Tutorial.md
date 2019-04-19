@@ -109,3 +109,27 @@
     &nbsp;&nbsp; timeoutSecs (optional) = timeout in seconds to wait until object text becomes equal to certain value. Default is 20 seconds.<br/>
     *Example:*<br/>
       &nbsp;&nbsp; waitForObjectText(newTicketPage.statusLine, "Completed" );
+
+## More self-explanatory helper functions
+```javascript
+navigate(urlString)
+
+isObjectPresent(obj)
+isObjectVisible(obj)
+isObjectEnabled(obj)
+
+clearText(obj) 
+
+getText(obj)
+getValue(obj)
+getAttribute(obj, attrName)
+getCssValue(obj, valName)
+
+assertCurrentPageUrl(url)
+assertObjectPresent(obj)
+assertObjectVisible(obj)
+
+getAlertText()
+acceptAlert()
+dismissAlert()
+```
