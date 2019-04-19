@@ -1,3 +1,5 @@
+## Video Tutorial - From Zero to Hero in Test Automation in 20 minutes!!!
+[![Video from zero to hero](http://23.236.144.243/VisualTAFScreenshots/youtubevideo.png)](https://www.youtube.com/watch?v=f3dMvVQ7NpA)
 
 
 ## Interacting with page elements
