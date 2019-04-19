@@ -14,13 +14,12 @@ As you probably know, automated testing boils down to interacting with web page 
     **Example:**<br/>
       &nbsp;&nbsp; *click(newTicketPage.CreateBtn );*
 
-
 - **typeText(obj, text )**  <br/>
     **Description** <br/>
-    Types text in web element. <br/>
-    **Parameters** <br/>
-    obj = page element<br/>
-    text = text to type in the element, if text == *null* or "" (empty string) then this command is skipped.<br/>
+    &nbsp;&nbsp; Types text in web element.  <br/>
+    **Parameters:** <br/>
+    &nbsp;&nbsp; obj = page element<br/>
+       &nbsp;&nbsp; text = text to type in the element, if text == *null* or "" (empty string) then this command is skipped. <br/>
     **Example:**<br/>
-        typeText(newTicketPage.subject, params.get("subject") );
+      &nbsp;&nbsp; *typeText(newTicketPage.subject, params.get("subject") );*
 
