@@ -5,11 +5,21 @@
 ## Interacting with page elements
 As you probably know, automated testing boils down to interacting with web page html elements and with Exl.js tool you use following commands
 
-- **click(obj, [flag])**  <br/>
+- **click(obj, [flag] )**  <br/>
     **Description** <br/>
     Performs click on web page element. <br/>
     **Parameters** <br/>
     obj = page element<br/>
-    flag (optional) = makes click data-driven, it's like condition, if flag == *null* or "" (empty string) then no click is performed <br/>
+    flag (optional) = makes click data-driven, it's like condition, if flag == *null* or "" (empty string) then no click is performed, this command is skipped. If this parameter is omitted then click is always performed. <br/>
     **Example:**<br/>
         click(newTicketPage.CreateBtn );
+
+- **typeText(obj, text )**  <br/>
+    **Description** <br/>
+    Types text in web element. <br/>
+    **Parameters** <br/>
+    obj = page element<br/>
+    text = text to type in the element, if text == *null* or "" (empty string) then this command is skipped.<br/>
+    **Example:**<br/>
+        typeText(newTicketPage.subject, params.get("subject") );
+
