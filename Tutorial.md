@@ -14,8 +14,8 @@
       &nbsp;&nbsp; click(newTicketPage.CreateBtn );
 
 - **typeText(obj, text )**  <br/>
-   **Description:* <br/>
-    &nbsp;&nbsp; Types text in web element.  <br/>
+   *Description:* <br/>
+    &nbsp;&nbsp; Types text in web element. <br/>
     *Parameters:* <br/>
     &nbsp;&nbsp; obj = page element<br/>
        &nbsp;&nbsp; text = text to type in the element, if text == *null* or "" (empty string) then this command is skipped. <br/>
