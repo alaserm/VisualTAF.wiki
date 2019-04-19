@@ -30,3 +30,13 @@
        &nbsp;&nbsp; itemText = text of item that will be selected in the list, if itemText == *null* or "" (empty string) then this command is skipped. <br/>
     *Example:*<br/>
       &nbsp;&nbsp; select(newTicketPage.colorDropdown, "Blue" );
+
+## Verifying page elements (a.k.a checkpoints)
+
+- **assertObjectVisible(obj)**  <br/>
+    *Description:* <br/>
+    &nbsp;&nbsp; Checks if object is present on the page and is visible. If not then it throws exception that will be shown in report.<br/>
+    *Parameters:* <br/>
+    &nbsp;&nbsp; obj = page element to be checked<br/>
+    *Example:*<br/>
+      &nbsp;&nbsp; assertObjectVisible(newTicketPage.CreateBtn );
