@@ -105,7 +105,7 @@
     &nbsp;&nbsp; Waits until object text becomes equal to certain value. If timeout expires then this function will throw timeout exception.<br/>
     *Parameters:* <br/>
     &nbsp;&nbsp; obj = Object which text we wait on.<br/>
-    &nbsp;&nbsp; obj = Text to wait on.<br/>
-    &nbsp;&nbsp; timeoutSecs (optional) = timeout in seconds to wait until object becomes visible. Default is 20 seconds.<br/>
+    &nbsp;&nbsp; text = Text to wait on.<br/>
+    &nbsp;&nbsp; timeoutSecs (optional) = timeout in seconds to wait until object text becomes equal to certain value. Default is 20 seconds.<br/>
     *Example:*<br/>
       &nbsp;&nbsp; waitForObjectText(newTicketPage.statusLine, "Completed" );
