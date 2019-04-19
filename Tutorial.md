@@ -49,4 +49,4 @@
     &nbsp;&nbsp; text = Text to be checked. Text can contain prefix "fullmatch/" for exact match and "regexp/" for regexp type of comparison.<br/>
     *Example:*<br/>
       &nbsp;&nbsp; assertObjectVisible(newTicketPage.errorInSubject, params.get("errorInSubject") );
-      &nbsp;&nbsp; assertObjectVisible(newTicketPage.successMessage, "regexp/Ticket was created, your reference #\d+" );
+      &nbsp;&nbsp; assertObjectVisible(newTicketPage.successMessage, "regexp/Success, your reference \d+" );
