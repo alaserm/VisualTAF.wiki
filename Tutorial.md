@@ -39,4 +39,14 @@
     *Parameters:* <br/>
     &nbsp;&nbsp; obj = page element to be checked<br/>
     *Example:*<br/>
-      &nbsp;&nbsp; assertObjectVisible(newTicketPage.CreateBtn );
+      &nbsp;&nbsp; assertObjectVisible(newTicketPage.createBtn );
+
+- **assertObjectText(obj, text)**  <br/>
+    *Description:* <br/>
+    &nbsp;&nbsp; Checks if the object has specified text. If not then it throws exception that will be shown in report.<br/>
+    *Parameters:* <br/>
+    &nbsp;&nbsp; obj = page element to be checked<br/>
+    &nbsp;&nbsp; text = Text to be checked. Text can contain prefix "fullmatch/" for exact match and "regexp/" for regexp type of comparison.<br/>
+    *Example:*<br/>
+      &nbsp;&nbsp; assertObjectVisible(newTicketPage.errorInSubject, params.get("errorInSubject") );
+      &nbsp;&nbsp; assertObjectVisible(newTicketPage.successMessage, "regexp/Ticket was created, your reference #\d+" );
