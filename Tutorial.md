@@ -24,7 +24,7 @@
 
 - **select(list, itemText )**  <br/>
    *Description:* <br/>
-    &nbsp;&nbsp; Select item in list. <br/>
+    &nbsp;&nbsp; Selects item in a list. <br/>
     *Parameters:* <br/>
     &nbsp;&nbsp; list = page element representing selectable list<br/>
        &nbsp;&nbsp; itemText = text of item that will be selected in the list, if itemText == *null* or "" (empty string) then this command is skipped. <br/>
