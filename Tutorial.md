@@ -22,3 +22,11 @@
     *Example:*<br/>
       &nbsp;&nbsp; typeText(newTicketPage.subject, params.get("subject") );
 
+- **select(list, itemText )**  <br/>
+   *Description:* <br/>
+    &nbsp;&nbsp; Select item in dropdown list. <br/>
+    *Parameters:* <br/>
+    &nbsp;&nbsp; dropdown = page element representing list<br/>
+       &nbsp;&nbsp; itemText = text of item that will be selected in the list, if itemText == *null* or "" (empty string) then this command is skipped. <br/>
+    *Example:*<br/>
+      &nbsp;&nbsp; select(newTicketPage.colorDropdown, "Blue" );
