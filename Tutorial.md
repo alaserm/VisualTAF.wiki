@@ -133,6 +133,39 @@ getAlertText()
 acceptAlert()
 dismissAlert()
 ```
+## Typical Page Object that encapsulates web elements of certain page (stored under "Page Objects" folder in ExlJS tool)
+```javascript
+//loginPage.js
+//Encapsulates web elements of loginPage
+var loginPage =
+{
+	email : selectorAndDescription("#email", "Email Field"), 
+	password : selectorAndDescription("#password", "Password Field"), 
+	loginButton : selectorAndDescription("button[type=submit]", "Login Button"), 
+
+
+	url : "http://23.236.144.243/TicketsAUT/public/login"
+ };
+```
+
+## Typical "form-filling" type of keyword (stored under "Keywords" folder in ExlJS tool)
+```javascript
+//loginModule.js
+//encapsulates all actions related to loginModule
+
+var loginModule = {};
+loginModule.login = function(params) {
+
+	navigate(loginPage.url);
+
+	typeText(loginPage.email, params.get('email') );
+	typeText(loginPage.password, params.get('password') );
+	
+	click(loginPage.loginButton );
+
+
+}
+```
 
 *For technical support and questions contact **alaserm@yahoo.com**<br>
 I can also provide affordable turn-key automation services for your organisation.*
