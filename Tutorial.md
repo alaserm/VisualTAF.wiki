@@ -50,3 +50,14 @@
     *Example:*<br/>
       &nbsp;&nbsp; assertObjectVisible(newTicketPage.errorInSubject, params.get("errorInSubject") ); <br/>
       &nbsp;&nbsp; assertObjectVisible(newTicketPage.successMessage, "regexp/Success, your reference \d+" );
+
+- **assertObjectAttrubute(obj, attrName, attrValue)**  <br/>
+    *Description:* <br/>
+    &nbsp;&nbsp; Checks if the object attribute equals to certain value. If not then it throws exception that will be shown in report.<br/>
+    *Parameters:* <br/>
+    &nbsp;&nbsp; obj = page element to be checked<br/>
+    &nbsp;&nbsp; attrName = Attribute name that you want to check.<br/>
+    &nbsp;&nbsp; attrValue = Value that you want to check in object attribute.<br/>
+    *Example:*<br/>
+      &nbsp;&nbsp; assertObjectAttribute(newTicketPage.subject, "class", "form-element" ); <br/>
+      &nbsp;&nbsp; assertObjectAttribute(newTicketPage.description, "cols", params.get("descriptionCols") );
