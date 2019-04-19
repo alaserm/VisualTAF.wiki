@@ -11,14 +11,14 @@
     &nbsp;&nbsp; obj = page element<br/>
        &nbsp;&nbsp; flag (optional) = makes click data-driven, it's like condition, if flag == *null* or "" (empty string) then no click is performed, this command is skipped. If this parameter is omitted then click is always performed. <br/>
     *Example:*<br/>
-      &nbsp;&nbsp; *click(newTicketPage.CreateBtn );*
+      &nbsp;&nbsp; click(newTicketPage.CreateBtn );
 
 - **typeText(obj, text )**  <br/>
-    **Description** <br/>
+   **Description:* <br/>
     &nbsp;&nbsp; Types text in web element.  <br/>
-    **Parameters:** <br/>
+    *Parameters:* <br/>
     &nbsp;&nbsp; obj = page element<br/>
        &nbsp;&nbsp; text = text to type in the element, if text == *null* or "" (empty string) then this command is skipped. <br/>
-    **Example:**<br/>
-      &nbsp;&nbsp; *typeText(newTicketPage.subject, params.get("subject") );*
+    *Example:*<br/>
+      &nbsp;&nbsp; typeText(newTicketPage.subject, params.get("subject") );
 
