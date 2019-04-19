@@ -76,8 +76,17 @@
 
 - **waitForAngularJQueryJS([timeoutSecs])**  <br/>
     *Description:* <br/>
-    &nbsp;&nbsp; Waits until JS/jQuery/Angular gets idle before proceeding, this makes sure that page is fully loaded from API. If timeout expires this function will throw timeout exception.<br/>
+    &nbsp;&nbsp; Waits until JS/jQuery/Angular calls gets idle before proceeding, this makes sure that page is fully loaded from API. If timeout expires then this function will throw timeout exception.<br/>
     *Parameters:* <br/>
     &nbsp;&nbsp; timeoutSecs (optional) = timeout in seconds to wait until JS/jQuery/Angular calls get idle. Default is 20 seconds.<br/>
     *Example:*<br/>
       &nbsp;&nbsp; waitForAngularJQueryJS();
+
+- **waitForObjectToBecomeInvisible(obj, [timeoutSecs])**  <br/>
+    *Description:* <br/>
+    &nbsp;&nbsp; Waits until object becomes invisible. It is particularly useful when application shows "spinner" object during loading and hides it when fully loaded. If timeout expires then this function will throw timeout exception.<br/>
+    *Parameters:* <br/>
+    &nbsp;&nbsp; obj = Object to wait on, until it becomes invisible.<br/>
+    &nbsp;&nbsp; timeoutSecs (optional) = timeout in seconds to wait until object becomes invisible. Default is 20 seconds.<br/>
+    *Example:*<br/>
+      &nbsp;&nbsp; waitForObjectToBecomeInvisible(newTicketPage.loadSpinner, 15);
